@@ -1,4 +1,4 @@
-﻿/* USER CODE BEGIN Header */
+/* USER CODE BEGIN Header */
 /**
   ******************************************************************************
   * @file           : main.c
@@ -118,7 +118,8 @@ int main(void)
 	KT6328_GPIO_Init();
 	KT6328_Enable();
 	
-	//power GPIO浣胯兘鍜岀數姹犱緵鐢典娇鑳?	Power_Init();
+	//power GPIO浣胯兘鍜岀數姹犱緵鐢典娇鑳?	
+	Power_Init();
 
 	//PWM Start
 	HAL_TIM_PWM_Start(&htim3, TIM_CHANNEL_3);
