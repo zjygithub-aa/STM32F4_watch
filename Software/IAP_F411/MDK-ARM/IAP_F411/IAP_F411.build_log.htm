@@ -1,0 +1,148 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.30.0.0
+Copyright (C) 2020 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 jiayangdada, 1, LIC=JL28G-V4KKP-HLKCL-016J4-J3CT2-3VMLZ
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.30.0.0
+Toolchain Path:  D:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 6 (build 750)
+Assembler:       Armasm.exe V5.06 update 6 (build 750)
+Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
+Library Manager: ArmAr.exe V5.06 update 6 (build 750)
+Hex Converter:   FromElf.exe V5.06 update 6 (build 750)
+CPU DLL:         SARMCM3.DLL V5.30.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.7.0
+Dialog DLL:      TCM.DLL V1.42.0.0
+ 
+<h2>Project:</h2>
+D:\OV-Watch-main\Software\IAP_F411\MDK-ARM\IAP_F411.uvprojx
+Project File Date:  03/02/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Rebuild target 'IAP_F411'
+assembling startup_stm32f411xe.s...
+compiling stm32f4xx_ll_adc.c...
+compiling gpio.c...
+compiling tim.c...
+compiling stm32f4xx_hal_msp.c...
+compiling stm32f4xx_it.c...
+compiling KT6328.c...
+compiling main.c...
+../Core/Src/main.c(154): warning:  #177-D: variable "str_flag"  was declared but never referenced
+      char *str_flag;
+../Core/Src/main.c(155): warning:  #177-D: variable "address"  was declared but never referenced
+      uint32_t address = 0x08008000; // Flash æ¶?î…?æš?éŽ?î†?æ®?ç’?å³?î?é?æ?æ½?
+../Core/Src/main.c: 2 warnings, 0 errors
+compiling adc.c...
+compiling stm32f4xx_hal_pwr_ex.c...
+compiling stm32f4xx_hal_rcc_ex.c...
+compiling stm32f4xx_hal_cortex.c...
+compiling stm32f4xx_hal_gpio.c...
+compiling power.c...
+..\BSP\POWER\power.c(90): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if((voltage >= 4.2))
+..\BSP\POWER\power.c(92): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 4.06 && voltage <4.2)
+..\BSP\POWER\power.c(92): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 4.06 && voltage <4.2)
+..\BSP\POWER\power.c(94): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.98 && voltage <4.06)
+..\BSP\POWER\power.c(94): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.98 && voltage <4.06)
+..\BSP\POWER\power.c(96): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.92 && voltage <3.98)
+..\BSP\POWER\power.c(96): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.92 && voltage <3.98)
+..\BSP\POWER\power.c(98): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.87 && voltage <3.92)
+..\BSP\POWER\power.c(98): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.87 && voltage <3.92)
+..\BSP\POWER\power.c(100): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.82 && voltage <3.87)
+..\BSP\POWER\power.c(100): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.82 && voltage <3.87)
+..\BSP\POWER\power.c(102): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.79 && voltage <3.82)
+..\BSP\POWER\power.c(102): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.79 && voltage <3.82)
+..\BSP\POWER\power.c(104): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.77 && voltage <3.79)
+..\BSP\POWER\power.c(104): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.77 && voltage <3.79)
+..\BSP\POWER\power.c(106): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.74 && voltage <3.77)
+..\BSP\POWER\power.c(106): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.74 && voltage <3.77)
+..\BSP\POWER\power.c(108): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.68 && voltage <3.74)
+..\BSP\POWER\power.c(108): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.68 && voltage <3.74)
+..\BSP\POWER\power.c(110): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.45 && voltage <3.68)
+..\BSP\POWER\power.c(110): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	else if(voltage >= 3.45 && voltage <3.68)
+..\BSP\POWER\power.c: 21 warnings, 0 errors
+compiling stm32f4xx_hal_flash.c...
+compiling stm32f4xx_hal_flash_ex.c...
+compiling spi.c...
+compiling lcd_init.c...
+compiling usart.c...
+compiling key.c...
+compiling delay.c...
+compiling stm32f4xx_hal_adc_ex.c...
+compiling stm32f4xx_hal_pwr.c...
+compiling stm32f4xx_hal_dma.c...
+compiling stm32f4xx_hal_flash_ramfunc.c...
+compiling stm32f4xx_hal_exti.c...
+compiling stm32f4xx_hal.c...
+compiling lcd.c...
+compiling stm32f4xx_hal_adc.c...
+compiling stm32f4xx_hal_rcc.c...
+compiling stm32f4xx_hal_dma_ex.c...
+compiling stm32f4xx_hal_spi.c...
+compiling system_stm32f4xx.c...
+compiling stm32f4xx_hal_tim.c...
+compiling stm32f4xx_hal_uart.c...
+compiling stm32f4xx_hal_tim_ex.c...
+compiling common.c...
+compiling menu.c...
+compiling flash_if.c...
+compiling ymodem.c...
+linking...
+Program Size: Code=12456 RO-data=15616 RW-data=36 ZI-data=2636  
+FromELF: creating hex file...
+"IAP_F411\IAP_F411.axf" - 0 Error(s), 23 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.7.0.pack
+                ARM.CMSIS.5.7.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.4.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.7.0.pack
+                Keil.STM32F4xx_DFP.2.7.0
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_IAP_F411
+  D:\Keil_v5\ARM\CMSIS\5.7.0\CMSIS\Core\Include
+  D:\Keil_v5\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.4.0
+      Include file:  CMSIS\Core\Include\tz_context.h
+Build Time Elapsed:  00:00:03
+</pre>
+</body>
+</html>
